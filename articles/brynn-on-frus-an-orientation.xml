@@ -19,27 +19,11 @@
     <text>
         <body>
             <div>
-                <div xmlns="http://www.w3.org/1999/xhtml">
-                    <!-- Start of Brightcove Player -->
-                    <div style="display:none"/>
-                    <!--By use of this code snippet, I agree to the Brightcove Publisher T and C found at https://accounts.brightcove.com/en/terms-and-conditions/. -->
-                    <script type="text/javascript"
-                        src="http://admin.brightcove.com/js/BrightcoveExperiences.js"/>
-                    <object id="myExperience1176174173001" class="BrightcoveExperience">
-                        <param name="bgcolor" value="#FFFFFF"/>
-                        <param name="width" value="486"/>
-                        <param name="height" value="412"/>
-                        <param name="playerID" value="642900215001"/>
-                        <param name="playerKey"
-                            value="AQ~~,AAAAAGWqYgE~,KxHPzbPALrGbr42hNpx45lOyQ1a-Nw88"/>
-                        <param name="isVid" value="true"/>
-                        <param name="dynamicStreaming" value="true"/>
-                        <param name="@videoPlayer" value="1176174173001"/>
-                    </object>
-                    <!-- This script tag will cause the Brightcove Players defined above it to be created as soonas the line is read by the browser. If you wish to have the player instantiated only afterthe rest of the HTML is processed and the page load is complete, remove the line.-->
-                    <script type="text/javascript">brightcove.createExperiences();</script>
-                    <!-- End of Brightcove Player -->
-                </div>
+                <figure type="video">
+                    <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=09aZiBkOxyM">
+                        <desc>The Foreign Relations of the United States Series: An Orientation</desc>
+                    </media>
+                </figure>
                 <p rend="italic">A brief video with accompanying transcript of Ambassador Edward
                     Brynn speaking about the <hi rend="italic">Foreign Relations of the United
                         States</hi> series—its history, evolution, and continuing significance.</p>
